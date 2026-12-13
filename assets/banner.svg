@@ -1,0 +1,215 @@
+<svg width="1280" height="320" viewBox="0 0 1280 320" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#238636;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#2ea043;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3fb950;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6">
+        <animate attributeName="offset" values="-1;0;1" dur="3s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.6">
+        <animate attributeName="offset" values="-1;0;1" dur="3s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.6">
+        <animate attributeName="offset" values="-1;0;1" dur="3s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+
+    <!-- Radial glow -->
+    <radialGradient id="glowGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.3" />
+      <stop offset="70%" style="stop-color:#a371f7;stop-opacity:0.1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:0" />
+    </radialGradient>
+
+    <!-- Particle animation -->
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1" />
+    </filter>
+
+    <!-- Text shadow filter -->
+    <filter id="textShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#58a6ff" flood-opacity="0.5"/>
+    </filter>
+
+    <!-- Subtitle shadow -->
+    <filter id="subtitleShadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#8b949e" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="320" fill="url(#bgGradient)" />
+  
+  <!-- Subtle radial glow behind title -->
+  <ellipse cx="640" cy="140" rx="400" ry="120" fill="url(#glowGradient)" />
+  
+  <!-- Animated flowing line at top -->
+  <path d="M0,20 Q320,10 640,20 T1280,20" 
+        stroke="url(#flowGradient)" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.5">
+    <animate attributeName="d" 
+             values="M0,20 Q320,10 640,20 T1280,20; M0,25 Q320,30 640,15 T1280,25; M0,20 Q320,10 640,20 T1280,20" 
+             dur="4s" 
+             repeatCount="indefinite" />
+  </path>
+
+  <!-- Animated flowing line at bottom -->
+  <path d="M0,300 Q320,310 640,300 T1280,300" 
+        stroke="url(#flowGradient)" 
+        stroke-width="2" 
+        fill="none" 
+        opacity="0.3">
+    <animate attributeName="d" 
+             values="M0,300 Q320,310 640,300 T1280,300; M0,295 Q320,290 640,305 T1280,295; M0,300 Q320,310 640,300 T1280,300" 
+             dur="4s" 
+             repeatCount="indefinite" />
+  </path>
+
+  <!-- Floating particles -->
+  <g filter="url(#blur)">
+    <circle cx="100" cy="80" r="3" fill="#58a6ff" opacity="0.6">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="100;110;100" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.6;0.2;0.6" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="200" cy="240" r="2" fill="#a371f7" opacity="0.5">
+      <animate attributeName="cy" values="240;220;240" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="200;210;200" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="400" cy="50" r="2.5" fill="#f78166" opacity="0.5">
+      <animate attributeName="cy" values="50;70;50" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="400;390;400" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="280" r="2" fill="#3fb950" opacity="0.5">
+      <animate attributeName="cy" values="280;260;280" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="600;610;600" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.1;0.5" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="850" cy="60" r="3" fill="#58a6ff" opacity="0.4">
+      <animate attributeName="cy" values="60;40;60" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="850;860;850" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1000" cy="250" r="2.5" fill="#a371f7" opacity="0.4">
+      <animate attributeName="cy" values="250;270;250" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="1000;990;1000" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.1;0.4" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1150" cy="100" r="2" fill="#f78166" opacity="0.5">
+      <animate attributeName="cy" values="100;120;100" dur="7s" repeatCount="indefinite" />
+      <animate attributeName="cx" values="1150;1140;1150" dur="8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0.2;0.5" dur="6s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Decorative geometric shapes - animated -->
+  <g opacity="0.15">
+    <!-- Rotating hexagon -->
+    <polygon points="640,50 680,90 640,130 600,130 560,90 600,50" fill="url(#accentGradient)">
+      <animateTransform attributeName="transform" type="rotate" from="0 640 90" to="360 640 90" dur="20s" repeatCount="indefinite" />
+    </polygon>
+    
+    <!-- Pulsing circles left -->
+    <circle cx="150" cy="160" r="30" fill="#58a6ff">
+      <animate attributeName="r" values="30;40;30" dur="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.15;0.05;0.15" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="150" cy="160" r="20" fill="#58a6ff">
+      <animate attributeName="r" values="20;30;20" dur="3s" repeatCount="indefinite" begin="0.5s" />
+      <animate attributeName="opacity" values="0.1;0.02;0.1" dur="3s" repeatCount="indefinite" begin="0.5s" />
+    </circle>
+    
+    <!-- Pulsing circles right -->
+    <circle cx="1130" cy="160" r="30" fill="#a371f7">
+      <animate attributeName="r" values="30;40;30" dur="3s" repeatCount="indefinite" begin="1s" />
+      <animate attributeName="opacity" values="0.15;0.05;0.15" dur="3s" repeatCount="indefinite" begin="1s" />
+    </circle>
+    <circle cx="1130" cy="160" r="20" fill="#a371f7">
+      <animate attributeName="r" values="20;30;20" dur="3s" repeatCount="indefinite" begin="1.5s" />
+      <animate attributeName="opacity" values="0.1;0.02;0.1" dur="3s" repeatCount="indefinite" begin="1.5s" />
+    </circle>
+  </g>
+
+  <!-- MCP Protocol icons - floating -->
+  <g opacity="0.12" font-family="monospace" font-size="24" font-weight="bold">
+    <text x="80" y="170" fill="#58a6ff">MCP</text>
+    <text x="1150" y="170" fill="#a371f7">MCP</text>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="4s" repeatCount="indefinite" />
+  </g>
+
+  <!-- Main Title - ALWAYS IN FOREGROUND -->
+  <text x="640" y="135" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="48" 
+        font-weight="800" 
+        text-anchor="middle" 
+        fill="url(#textGradient)" 
+        filter="url(#textShadow)"
+        dominant-baseline="middle">
+    Awesome Repository MCP Server
+  </text>
+
+  <!-- Subtitle - ALWAYS IN FOREGROUND -->
+  <text x="640" y="195" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="20" 
+        font-weight="400" 
+        text-anchor="middle" 
+        fill="#8b949e" 
+        filter="url(#subtitleShadow)"
+        dominant-baseline="middle">
+    Curated SaaS &amp; Open-Source Model Context Protocol Servers for GitHub, GitLab &amp; Git Repositories
+  </text>
+
+  <!-- Badge row - ALWAYS IN FOREGROUND -->
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <!-- Stars badge -->
+    <g transform="translate(420, 240)">
+      <rect x="0" y="0" width="100" height="24" rx="12" fill="#58a6ff" opacity="0.9" />
+      <text x="50" y="16" text-anchor="middle" fill="white">★ Stars</text>
+    </g>
+    
+    <!-- Contributors badge -->
+    <g transform="translate(540, 240)">
+      <rect x="0" y="0" width="120" height="24" rx="12" fill="#a371f7" opacity="0.9" />
+      <text x="60" y="16" text-anchor="middle" fill="white">👥 Contributors</text>
+    </g>
+    
+    <!-- License badge -->
+    <g transform="translate(680, 240)">
+      <rect x="0" y="0" width="90" height="24" rx="12" fill="#2ea043" opacity="0.9" />
+      <text x="45" y="16" text-anchor="middle" fill="white">MIT License</text>
+    </g>
+    
+    <!-- Last Updated badge -->
+    <g transform="translate(790, 240)">
+      <rect x="0" y="0" width="140" height="24" rx="12" fill="#f78166" opacity="0.9" />
+      <text x="70" y="16" text-anchor="middle" fill="white">📅 Dec 2026</text>
+    </g>
+  </g>
+
+  <!-- Bottom accent line -->
+  <line x1="200" y1="285" x2="1080" y2="285" stroke="url(#textGradient)" stroke-width="1" opacity="0.3" />
+</svg>
