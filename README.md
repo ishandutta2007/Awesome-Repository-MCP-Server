@@ -161,4 +161,5 @@ Let's expand open repository MCP servers while recognizing the convenience of of
 ## 📈 Star History
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Repository-MCP-Server&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Repository-MCP-Server&type=date&legend=top-left)
-[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Repository-MCP-Server&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Repository-MCP-Server&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Repository-MCP-Server&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Repository-MCP-Server&type=date&legend=top-left)# Awesome-Repository-MCP-Server
+
