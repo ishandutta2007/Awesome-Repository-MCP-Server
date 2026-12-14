@@ -54,7 +54,7 @@ The **Repository MCP Server** sector sits at the intersection of **AI agent tool
 
 ## Open-Source GitHub Projects
 
-> 📊 **Sorted by GitHub stars (descending)** — Each entry includes a live star badge linking to the stargazers page.
+> 📊 **Sorted by GitHub_Stars (descending)** — Each entry includes a live Stars_Badge linking to the stargazers page.
 
 ### Official & Reference Repository Servers
 
